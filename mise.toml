@@ -2,7 +2,8 @@
 uv = "0.13.9"
 "aqua:astral-sh/ruff" = "0.17.6"
 osv-scanner = "2.7.1"
-betterleaks = "latest"
+# Закреплён мажор: во второй версии сменились параметры командной строки
+betterleaks = "2"
 hk = "2"
 jactionlint = "latest"
 lychee = "latest"
